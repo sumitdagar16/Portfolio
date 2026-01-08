@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Designer Portfolio</title>
+
+<!-- GOOGLE FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* =======================
+   GLOBAL STYLES
+======================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #2a0638, #120018);
+  color: #fff;
+  scroll-behavior: smooth;
+}
+
+a { text-decoration: none; color: inherit; }
+
+/* =======================
+   NAVBAR
+======================= */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+}
+
+nav h2 {
+  color: #b455ff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li a:hover {
+  color: #b455ff;
+}
+
+.btn {
+  background: linear-gradient(135deg, #b455ff, #7a2bcb);
+  padding: 10px 22px;
+  border-radius: 25px;
+  color: #fff;
+}
+
+/* =======================
+   HERO
+======================= */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 8%;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  max-width: 550px;
+}
+
+.hero-text .tag {
+  color: #b455ff;
+  font-size: 14px;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  margin: 10px 0;
+}
+
+.hero-text h1 span {
+  color: #b455ff;
+}
+
+.hero-text h2 {
+  color: #c9a8e0;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  color: #c9a8e0;
+  line-height: 1.7;
+}
+
+.buttons {
+  margin-top: 25px;
+  display: flex;
+  gap: 15px;
+}
+
+.btn-outline {
+  border: 1px solid #b455ff;
+  padding: 10px 22px;
+  border-radius: 25px;
+  color: #b455ff;
+}
+
+.hero-card {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 60px;
+  margin-top: 30px;
+}
+
+.avatar {
+  font-size: 90px;
+}
+
+/* =======================
+   SECTIONS
+======================= */
+.section {
+  padding: 80px 8%;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.section-text {
+  max-width: 650px;
+  margin: auto;
+  color: #c9a8e0;
+}
+
+/* =======================
+   CARDS
+======================= */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.card {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 18px;
+  padding: 25px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px #b455ff55;
+}
+
+.tag-small {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 12px;
+  color: #b455ff;
+}
+
+/* =======================
+   FOOTER
+======================= */
+footer {
+  padding: 20px;
+  text-align: center;
+  color: #c9a8e0;
+}
+
+/* =======================
+   RESPONSIVE
+======================= */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .buttons {
+    justify-content: center;
+    padding: 50;
+  }
+
+  nav ul {
+    display: none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h2>Sumit's Portfolio</h2>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <!--<li><a href="#services">Services</a></li>-->
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#certificates">Certificates</a></li>
+    <li><a href="#contact" class="btn">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-text">
+    <span class="tag">WELCOME TO MY WORLD ✨</span>
+    <h1>Hi, I'm <span>Sumit Dagar</span></h1>
+    <h2>Web Designer & Frontend Developer</h2>
+    <p>
+      I design and build modern, responsive, and visually engaging websites
+      that help brands grow online.
+    </p>
+    <div class="buttons">
+      <a href="#projects" class="btn">My Projects</a>
+      <a href="https://www.canva.com/design/DAG5ghhaB3c/NSszYYb8hFG99_I2TMGxmA/edit?utm_content=DAG5ghhaB3c&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" class="btn-outline">Download CV</a>
+    </div>
+  </div>
+
+  <div class="hero-card">
+    <img src="developer-working-from-home-man-sitting-chair-coding-laptop-vector-illustration_533410-694-removebg-preview.png" height="80"
+    >
+    
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <h2 class="section-title">About Me</h2>
+  <p class="section-text">
+    I'm a passionate Web Designer focused on clean UI, modern layouts,
+    and performance-optimized websites.
+  </p>
+</section>
+
+<!-- SERVICES -->
+<!--<section id="services" class="section">
+  <h2 class="section-title">Services</h2>
+  <div class="card-grid">
+    <div class="card"><h3>Web Design</h3><p>Modern and brand-focused designs.</p></div>
+    <div class="card"><h3>Frontend Development</h3><p>Fast and responsive websites.</p></div>
+    <div class="card"><h3>Responsive Design</h3><p>Mobile-first layouts.</p></div>
+    <div class="card"><h3>Optimization</h3><p>SEO and performance improvements.</p></div>
+  </div>
+</section>-->
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <h2 class="section-title">My Projects</h2>
+  <div class="card-grid">
+    <div class="card"><h3>Portfolio Website</h3><p>HTML, CSS, JS</p></div>
+    <div class="card"><h3>Spotify clone</h3><p>HTML,CSS,JAVA</p></div>
+   
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates" class="section">
+  <h2 class="section-title">Certificates</h2>
+  <div class="card-grid">
+    <div class="card"><h3>INTRODUCTION TO PYTHON</h3><p>BY SAYLORS</p></div>
+    <div class="card"><h3>ANGER MANAGEMENT</h3><p>BY</p></div>
+    
+  </div>
+</section>
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <h2 class="section-title">Contact Me</h2>
+  <p class="section-text">Let’s work together on your next project.</p>
+  <a href="mailto:sumitdagar7277@gmail.com" class="btn">Send Email</a>
+</section>
+
+<footer>
+  <p>© 2026 Sumit Dagar. All rights reserved.</p>
+</footer>
+
+<script>
+/* =======================
+   SMOOTH SCROLL
+======================= */
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+  link.addEventListener('click', e => {
+    e.preventDefault();
+    document.querySelector(link.getAttribute('href'))
+      .scrollIntoView({ behavior: 'smooth' });
+  });
+});
+</script>
+
+</body>
+</html>
